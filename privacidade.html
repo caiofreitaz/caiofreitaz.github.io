@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade · GTA6 Shorts Factory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="marca" href="index.html">GTA6 Shorts Factory</a>
+    <nav aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="privacidade.html" aria-current="page">Política de Privacidade</a>
+      <a href="termos.html">Termos de Serviço</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Política de Privacidade</h1>
+  <p class="data">Última atualização: 29 de dezembro de 2026.</p>
+
+  <p>Esta política descreve como a GTA6 Shorts Factory trata dados. A aplicação é uma ferramenta independente, operada localmente pelo proprietário de seus próprios canais, que é o seu único usuário. Ela não é oferecida ao público.</p>
+
+  <h2>1. Serviços do YouTube e do Google</h2>
+  <p>A aplicação usa os <strong>YouTube API Services</strong>. O uso desses serviços está sujeito aos <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. O tratamento de dados pelo Google é descrito na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+  <h2>2. Dados acessados pelas APIs do Google</h2>
+  <p>O acesso só ocorre depois que o proprietário concede as permissões na tela de consentimento do Google.</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Permissão</th><th>Dados e ações</th></tr></thead>
+      <tbody>
+        <tr><td><code>youtube.upload</code></td><td>Envio de vídeos, com título, descrição e configurações de publicação.</td></tr>
+        <tr><td><code>youtube.readonly</code></td><td>Identificação e nome do canal, estatísticas do canal (como número de inscritos), lista de envios e, por vídeo, identificador, título, descrição, privacidade, horário agendado, situação do processamento e estatísticas.</td></tr>
+        <tr><td><code>youtube.force-ssl</code></td><td>Agendar ou cancelar a publicação, enviar legendas e apagar vídeos do próprio canal.</td></tr>
+        <tr><td><code>yt-analytics.readonly</code></td><td>Relatórios do canal e dos vídeos, como visualizações, tempo assistido, duração e porcentagem médias, retenção, curtidas, número de comentários, compartilhamentos e inscritos ganhos.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>A aplicação também guarda as credenciais de autorização (tokens OAuth) necessárias para agir em nome do proprietário. Ela não recebe a senha da conta Google e não lê o texto de comentários.</p>
+
+  <h2>3. Para que os dados são usados</h2>
+  <ul>
+    <li>Publicar e agendar vídeos no canal correto e evitar envios duplicados.</li>
+    <li>Confirmar o resultado de cada publicação.</li>
+    <li>Exibir o desempenho no painel local e priorizar formatos de vídeo com melhor retenção.</li>
+    <li>Avisar quando a autorização expira ou é revogada.</li>
+  </ul>
+
+  <h2>4. Armazenamento e proteção</h2>
+  <ul>
+    <li>Os dados ficam no computador do proprietário, em banco de dados e arquivos locais.</li>
+    <li>Os tokens OAuth ficam em arquivos locais. A aplicação não aplica criptografia própria a esses arquivos nem ao banco de dados; a proteção depende do controle de acesso ao computador.</li>
+    <li>O painel de administração aceita conexões apenas do próprio computador.</li>
+    <li>A comunicação com as APIs externas usa HTTPS.</li>
+    <li>Os registros de execução têm um filtro para ocultar credenciais.</li>
+    <li>Cópias de segurança são feitas manualmente, ficam sob controle do proprietário e podem conter esses dados.</li>
+  </ul>
+
+  <h2>5. Compartilhamento</h2>
+  <p>Os dados não são vendidos nem usados para publicidade. Os dados obtidos pelas APIs do YouTube (dados do canal, dos vídeos publicados e relatórios) não são enviados aos fornecedores de inteligência artificial, voz, hospedagem ou agendamento abaixo. Para produzir e publicar vídeos, o conteúdo do próprio proprietário é enviado a:</p>
+  <div class="tabela">
+    <table>
+      <thead><tr><th>Serviço</th><th>O que recebe</th></tr></thead>
+      <tbody>
+        <tr><td>YouTube (Google)</td><td>Vídeos, legendas, títulos, descrições e horários de publicação.</td></tr>
+        <tr><td>Google Gemini API</td><td>Gravações do jogo ou trechos delas, com áudio e imagens, roteiros, textos e a narração gerada, para análise, redação e controle de qualidade.</td></tr>
+        <tr><td>ElevenLabs</td><td>Textos de narração, para gerar a voz e, quando necessário, o áudio gerado, para sincronizar as legendas.</td></tr>
+        <tr><td>Cloudinary</td><td>Cópia temporária do vídeo, para que possa ser publicado no TikTok. A aplicação pede a remoção depois de confirmar a publicação.</td></tr>
+        <tr><td>Buffer e TikTok</td><td>Endereço do vídeo, legenda e horário, para publicação no TikTok.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Cada fornecedor trata o que recebe conforme a própria política. A aplicação tem um recurso opcional de alertas pelo Telegram, hoje desativado; se for ativado, os alertas poderão conter o nome do canal e a descrição de erros.</p>
+  <p>O uso das informações recebidas das APIs do Google se submete à <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+  <h2>6. Retenção</h2>
+  <p>Não há prazo automático de expiração: registros de publicação e métricas permanecem no banco local até serem excluídos pelo proprietário. A cópia temporária no Cloudinary é a exceção descrita acima; se a remoção falhar, ela pode permanecer até ser apagada manualmente.</p>
+
+  <h2>7. Como revogar o acesso</h2>
+  <p>O proprietário pode revogar o acesso a qualquer momento nas <a href="https://security.google.com/settings/security/permissions">permissões da Conta Google</a>. Depois disso a aplicação não consegue mais acessar o canal e emite um alerta na próxima verificação. A revogação não apaga automaticamente os dados já guardados no computador.</p>
+
+  <h2>8. Exclusão de dados</h2>
+  <p>A exclusão é manual, feita pelo proprietário: registros no banco de dados, arquivos de token, arquivos de vídeo e cópias de segurança. Os dados obtidos pelas APIs do YouTube são excluídos em até 7 dias a contar de um pedido de exclusão ou da revogação do acesso. Vídeos já publicados são removidos no YouTube Studio ou no TikTok.</p>
+
+  <h2>9. Este site</h2>
+  <p>Este site é estático e não usa cookies, scripts, formulários nem ferramentas de análise próprias. Ele é hospedado no GitHub Pages, e o GitHub pode registrar dados técnicos de acesso, como o endereço IP, conforme a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+
+  <h2>10. Alterações e contato</h2>
+  <p>Mudanças nesta política são publicadas nesta página, com nova data de atualização. Uma mudança no uso de dados do Google só vale depois de novo consentimento.</p>
+  <p>Dúvidas, reclamações e pedidos de exclusão: <a href="mailto:caio_lima.freitas@hotmail.com">caio_lima.freitas@hotmail.com</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <p><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Serviço</a> · <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> · <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a></p>
+  </div>
+</footer>
+</body>
+</html>
